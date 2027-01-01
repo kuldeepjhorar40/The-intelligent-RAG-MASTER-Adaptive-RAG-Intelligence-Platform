@@ -1,0 +1,20 @@
+ZORVEX TECHNOLOGIES — IT OPERATIONS SOP (DEMO)
+
+Document owner: IT Operations
+Version: 1.0
+SOP ID: IT-SOP-004
+
+Incident escalation:
+1. Report an incident in the internal support channel #it-helpdesk.
+2. Include the affected service, business impact, approximate start time and any error identifier.
+3. The service desk acknowledges and classifies the issue.
+4. High-impact production incidents are escalated to the on-call engineering owner.
+5. The incident owner records the investigation, mitigation and resolution in the ticket.
+
+Access and security:
+Do not paste passwords, access tokens, API keys or personal data into support tickets.
+Production access requires approval from the service owner.
+Remote employees must use approved authentication and device-security controls.
+
+Normal support:
+For standard laptop, account or software requests, open a helpdesk ticket with a short description and a screenshot that contains no confidential information.

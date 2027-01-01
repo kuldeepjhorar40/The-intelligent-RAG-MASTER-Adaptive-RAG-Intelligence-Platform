@@ -1,0 +1,15 @@
+ZORVEX TECHNOLOGIES — TRAVEL AND EXPENSE POLICY (DEMO)
+
+Document owner: Finance
+Version: 1.0
+Policy ID: FIN-TRAVEL-008
+
+Travel reimbursement:
+Employees must submit eligible travel expenses through the finance workflow within 15 calendar days after the trip ends.
+The submission must include the trip purpose, dates, itemized receipts and the relevant project or cost centre.
+
+Approval:
+The employee's manager reviews business purpose and budget. Finance performs the policy and receipt check before reimbursement is processed.
+
+Out-of-policy expenses:
+Expenses without a receipt or business purpose may be returned for clarification. Do not assume that an expense is reimbursable merely because it was paid during a business trip.

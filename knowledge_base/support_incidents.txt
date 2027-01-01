@@ -1,0 +1,16 @@
+ZORVEX TECHNOLOGIES — SUPPORT INCIDENT NOTES (DEMO)
+
+Document owner: Service Desk
+Version: 1.0
+Ticket: INC-2026-041
+
+Payment service incident summary:
+The payment service returned intermittent timeout errors for some requests. The first response from the service desk was to record the affected request identifiers and customer impact, then escalate the production incident to the on-call engineering owner.
+
+Investigation notes:
+The engineering team reviewed application logs and the payment provider status. The incident notes identified a temporary upstream provider slowdown as the suspected cause. The notes do not establish a permanent root cause.
+
+Resolution notes:
+Traffic stabilized after the upstream provider recovered. The incident owner was asked to document follow-up monitoring and customer communication.
+
+Use this document as a demo incident record. Do not represent the suspected cause as a confirmed root cause.

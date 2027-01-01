@@ -1,0 +1,17 @@
+ZORVEX TECHNOLOGIES — PROJECT DOCUMENTATION (DEMO)
+
+Project: Internal Knowledge Portal
+Document owner: Engineering
+Version: 1.0
+
+Authentication:
+The portal uses a central identity provider for employee sign-in. The application validates the identity token before allowing access to protected portal routes.
+
+Authorization:
+Authentication confirms who the user is. Authorization checks whether that user is permitted to access a requested resource. The portal uses role and department metadata to determine access.
+
+Document access:
+Search results must respect the employee's document permissions. A retrieved chunk must not be shown to a user who is not allowed to read its source document.
+
+Operational note:
+The project notes describe the demo architecture only. They are not a deployment or security certification.
